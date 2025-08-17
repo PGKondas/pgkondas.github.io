@@ -1,0 +1,39 @@
+:root {
+  --background-gray: #1F1F1F;
+  --footer-gray: #424242;
+  --gray-weak: #3D3D3D;
+  --gray-weaker: #707070;
+  --dropdown-text: #ffffff;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column; /* stack children vertically */
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+#middle-container {
+    flex: 1;                  /* take up remaining space */
+    display: flex;            /* let content + sidebar align horizontally */
+    background-color: blue;
+    font-family: 'Open Sans', sans-serif;
+    color: white;
+    font-size: 0.75rem;
+}
+
+#content-container {
+    flex: 1;                  /* fill available horizontal space */
+    background: lightblue;
+}
+
+#sidebar-container {
+    width: 15em;              /* fixed width sidebar */
+    background: navy;
+}
