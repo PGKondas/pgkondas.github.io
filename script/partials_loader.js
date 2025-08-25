@@ -1,9 +1,13 @@
 loadPartial('partials/window-controlbar.html', 'window-controlbar-container');
 loadPartial('partials/header.html', 'header-container');
-loadPartial('partials/content.html', 'content-container');
-loadPartial('partials/sidebar.html', 'sidebar-container');
 loadPartial('partials/footer.html', 'footer-container');
 
+loadPartial('partials/content/content-header.html', 'content-header-container');
+loadPartial('partials/content/content-body.html', 'content-body-container');
+loadPartial('partials/content/content-footer.html', 'content-footer-container');
+
+loadPartial('partials/sidebar/sidebar-header.html', 'sidebar-header-container');
+loadPartial('partials/sidebar/sidebar-body.html', 'sidebar-body-container');
 
 function loadPartial(filePath, targetId) {
     fetch(filePath)
@@ -16,4 +20,3 @@ function loadPartial(filePath, targetId) {
         })
         .catch(err => console.error(err));
 }
-

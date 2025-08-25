@@ -1,35 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- FONTS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
-    <!-- FONTS -->
-     
-    <link rel="stylesheet" type="text/css" href="style/index.css">
-    <link rel="stylesheet" type="text/css" href="style/window-controlbar.css">
-    <link rel="stylesheet" type="text/css" href="style/window-controlbar-dropdown.css">
-    <link rel="stylesheet" type="text/css" href="style/header.css">
-    <link rel="stylesheet" type="text/css" href="style/sidebar.css">
-    <link rel="stylesheet" type="text/css" href="style/footer.css">
+        <!-- FONTS -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Fira+Code:wght@300..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+        <!-- FONTS -->
+        
+        <!-- STYLES -->
+        <link rel="stylesheet" type="text/css" href="style/index.css">
+        <link rel="stylesheet" type="text/css" href="style/window-controlbar.css">
+        <link rel="stylesheet" type="text/css" href="style/window-controlbar-dropdown.css">
+        <link rel="stylesheet" type="text/css" href="style/header.css">
+        <link rel="stylesheet" type="text/css" href="style/content/content.css">
+        <link rel="stylesheet" type="text/css" href="style/content/content-header.css">
+        <link rel="stylesheet" type="text/css" href="style/content/content-body.css">
+        <link rel="stylesheet" type="text/css" href="style/content/content-footer.css">
+        <link rel="stylesheet" type="text/css" href="style/sidebar/sidebar.css">
+        <link rel="stylesheet" type="text/css" href="style/sidebar/sidebar-header.css">
+        <link rel="stylesheet" type="text/css" href="style/sidebar/sidebar-body.css">
+        <link rel="stylesheet" type="text/css" href="style/footer.css">
+        <!-- STYLES -->
 
-    <link rel="icon" type="image/png" href="assets/vs-logo.png">
-    <title>Bc. Patrik Kondaš</title>
-</head>
-<body>
-    <div id="window-controlbar-container"></div>
-    <div id="header-container"></div>
-    <div id="middle-container">
-        <div id="content-container"></div>
-        <div id="sidebar-container"></div>
-    </div>
-    <div id="footer-container"></div>
-</body>
+        <link rel="icon" type="image/png" href="assets/vs-logo.png">
+        <title>Bc. Patrik Kondaš</title>
+    </head>
 
-<script src="script/partials_loader.js"></script>
-<script src="script/fun_functions.js"></script>
+    <body>
+        <div id="window-controlbar-container"></div>
+        <div id="header-container"></div>
+        <div id="middle-container">
+            <div id="content-container">
+                <div id="content-header-container"></div>
+                <div id="content-body-container"></div>
+                <div id="content-footer-container"></div>
+            </div>
+            <div id="sidebar-container">
+                <div id="sidebar-header-container"></div>
+                <div id="sidebar-body-container"></div>
+            </div>
+        </div>
+        <div id="footer-container"></div>
+    </body>
+
+    <!-- SCRIPTS -->
+    <script src="script/partials_loader.js"></script>
+    <script src="script/extra_functions.js"></script>
+    <!-- SCRIPTS -->
 </html>

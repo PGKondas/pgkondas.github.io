@@ -15,25 +15,29 @@ html, body {
 }
 
 a {
-    text-decoration: none;
-    color: white;
+  text-decoration: none;
+  color: white;
 }
 
 #middle-container {
-    flex: 1;                  /* take up remaining space */
-    display: flex;            /* let content + sidebar align horizontally */
-    background-color: blue;
-    font-family: 'Open Sans', sans-serif;
-    color: white;
-    font-size: 0.75rem;
+  flex: 1;                  /* take up remaining space */
+  display: flex;            /* let content + sidebar align horizontally */
+  background-color: blue;
+  font-family: 'Open Sans', sans-serif;
+  color: white;
+  font-size: 0.75rem;
 }
 
 #content-container {
-    flex: 1;                  /* fill available horizontal space */
-    background: lightblue;
+  flex: 1;                  /* fill available horizontal space */
+  background: lightblue;
 }
 
 #sidebar-container {
-    width: 15em;              /* fixed width sidebar */
-    background: navy;
+  width: 15em;              /* fixed width sidebar */
+  background: navy;
+}
+
+ul {
+  list-style: none;
 }

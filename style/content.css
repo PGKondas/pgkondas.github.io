@@ -1,7 +1,0 @@
-#content-container {
-    flex: 1;                  /* fill available horizontal space */
-    background: lightblue;
-    min-height: 0;            /* required for flex child scrolling */
-  min-width: 0;             /* required for horizontal flex scrolling */
-}
-
