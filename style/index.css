@@ -1,43 +1,101 @@
-:root {
-  --background-gray: #1F1F1F;
-  --footer-gray: #424242;
-  --gray-weak: #3D3D3D;
-  --gray-weaker: #707070;
-  --dropdown-text: #ffffff;
-}
+/* ========== GENERAL ========== */
 
 html, body {
   height: 100%;
-  margin: 0;
-  padding: 0;
+  width: 100%;
+
   display: flex;
-  flex-direction: column; /* stack children vertically */
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(#0054C8, #002962);
+  font-size: 2.5vh;
+  color: #002962;
+
+  font-family: 'Inria Sans', sans-serif;
+  font-weight: normal;
 }
 
 a {
+  color: #002962;
+}
+
+#name
+{
+  font-size: 4vh;
+  margin-top: -1vh;
+}
+
+/* ========== BUSINESS CARD ========== */
+
+#business-card {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #F6F6F6;
+  border-radius: 1.5vh;
+  width: 60vw;
+  height: 80vh;
+}
+
+
+/* ========== SECTIONS ========== */
+
+#resume-section
+{
+  margin-top: 4vh;
+  margin-bottom: 4vh;
+  text-align: center;
+}
+
+#resume-section a
+{
+  display: block;
+}
+
+.info-section-part
+{
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  margin-bottom: -3.5vh;
+  font-size: 2.5vh;
+  margin-right: 5vh;
+  margin-left: 5vh;
+}
+
+#socials-section a 
+{
   text-decoration: none;
-  color: white;
 }
 
-#middle-container {
-  flex: 1;                  /* take up remaining space */
-  display: flex;            /* let content + sidebar align horizontally */
-  background-color: blue;
-  font-family: 'Open Sans', sans-serif;
-  color: white;
-  font-size: 0.75rem;
+/* *********** IMAGES *********** */
+
+#pfp
+{
+  width: 20vh;
+  height: 20vh;
+  border-radius: 1.5vh;
+  margin-bottom: 3vh;
 }
 
-#content-container {
-  flex: 1;                  /* fill available horizontal space */
-  background: lightblue;
+.info-img
+{
+  width: 2.5vh;
+  height: 2.5vh;
+  margin-right: 2vh;
 }
 
-#sidebar-container {
-  width: 15em;              /* fixed width sidebar */
-  background: navy;
-}
-
-ul {
-  list-style: none;
+.socials-img
+{
+  width: 4.5vh;
+  height: 4.5vh;
+  margin-right: 0.5vh;
+  margin-left: 0.5vh;
 }

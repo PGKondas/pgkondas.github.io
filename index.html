@@ -4,53 +4,54 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <!-- FONTS -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Fira+Code:wght@300..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
-        <!-- FONTS -->
-        
-        <!-- STYLES -->
-        <link rel="stylesheet" type="text/css" href="style/index.css">
-        <link rel="stylesheet" type="text/css" href="style/window-controlbar.css">
-        <link rel="stylesheet" type="text/css" href="style/window-controlbar-dropdown.css">
-        <link rel="stylesheet" type="text/css" href="style/header.css">
-        <link rel="stylesheet" type="text/css" href="style/content/content.css">
-        <link rel="stylesheet" type="text/css" href="style/content/content-header.css">
-        <link rel="stylesheet" type="text/css" href="style/content/content-body.css">
-        <link rel="stylesheet" type="text/css" href="style/content/content-footer.css">
-        <link rel="stylesheet" type="text/css" href="style/sidebar/sidebar.css">
-        <link rel="stylesheet" type="text/css" href="style/sidebar/sidebar-header.css">
-        <link rel="stylesheet" type="text/css" href="style/sidebar/sidebar-body.css">
-        <link rel="stylesheet" type="text/css" href="style/footer.css">
-        <!-- STYLES -->
+        <link href="https://fonts.googleapis.com/css2?family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
 
-        <link rel="icon" type="image/png" href="assets/vs-logo.png">
-        <title>Bc. Patrik Kondaš</title>
+        <link rel="stylesheet" type="text/css" href="style/index.css">
+
+        <link rel="icon" type="image/png" href="assets/vr.ico">
+        <title>Patrik Kondaš</title>
     </head>
 
     <body>
-        <div id="window-controlbar-container"></div>
-        <div id="header-container"></div>
-        <div id="middle-container">
-            <div id="content-container">
-                <div id="content-header-container"></div>
-                <div id="content-body-container"></div>
-                <div id="content-footer-container"></div>
+        <div id="business-card">
+
+            <p id="name"><strong>Bc. Patrik Kondaš</strong></p>
+            <img id="pfp" src="assets/pfp.jpg">
+
+            <div id="info-section">
+                <div id="work-info" class="info-section-part">
+                    <img id="work-img" class="info-img" src="assets/details/Work.png">
+                    <p>Siemens Healthineers s.r.o. - Software Developer/Engineer</p>
+                </div>
+                <div id="edu-info" class="info-section-part">
+                    <img id="edu-img" class="info-img" src="assets/details/Edu.png">
+                    <p>Technical University of Košice - Informatics</p>
+                </div>
+                <div id="house-info" class="info-section-part">
+                    <img id="house-img" class="info-img" src="assets/details/House.png">
+                    <p>Košice - Slovakia</p>
+                </div>
             </div>
-            <div id="sidebar-container">
-                <div id="sidebar-header-container"></div>
-                <div id="sidebar-body-container"></div>
+
+            <div id="resume-section">
+                <a href="resume/ResumePatrikKondas.pdf" download><strong>Resume</strong></a>
+                <a href="resume/ResumePatrikKondasEuroPass.pdf" download><strong>Europass Resume</strong></a>
+                <a href="javascript:void(0)"><strong>Portfolio</strong></a>
             </div>
+
+            <div id="socials-section">
+                <a href="mailto:p.g.kondas@gmail.com" target="_blank">
+                    <img id="email" class="socials-img" src="assets/contact/email.png" alt="Email">
+                </a>
+                <a href="https://www.linkedin.com/in/patrik-kondas/" target="_blank">
+                    <img id="li" class="socials-img" src="assets/contact/li.png" alt="LinkedIn">
+                </a>
+            </div>
+
         </div>
-        <div id="footer-container"></div>
     </body>
 
-    <!-- SCRIPTS -->
-    <script src="script/partials_loader.js"></script>
-    <script src="script/extra_functions.js"></script>
-    <!-- SCRIPTS -->
+    <script src="script/main.js"></script>
 </html>
